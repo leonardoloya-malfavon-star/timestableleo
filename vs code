@@ -1,0 +1,15 @@
+# Unit3-11: While Loops - Times Table
+# Author: Leonardo Loya-Malfavon
+# Description: Asks the user for a positive integer, then uses a while loop
+#              to print the multiplication times table from 10 to 20.
+
+# Get user input
+num = int(input("Enter a positive integer: "))
+
+# Start multiplier at 10
+multiplier = 10
+
+# Loop from 10 to 20, printing each result
+while multiplier <= 20:
+    print(str(num) + " x " + str(multiplier) + " = " + str(num * multiplier))
+    multiplier += 1
